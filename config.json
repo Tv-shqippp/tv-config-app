@@ -914,47 +914,11 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-hamburger-sv---bayern-munich",
-              "name": "Hamburger SV - Bayern Munich",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Hamburger_SV_logo.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/hamburger-bayern-munich",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-manchester-united---brentford",
-              "name": "Manchester United - Brentford",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Manchester_United_FC_crest.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/man-united-brentford",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-torino---lazio",
-              "name": "Torino - Lazio",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/03/Torino_FC_Logo.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/torino-lazio",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-psg---lorient",
-              "name": "PSG - Lorient",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Paris_Saint-Germain_F.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/psg-lorient",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-inter---genoa",
               "name": "Inter - Genoa",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyeryery.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/inter-genoa",
+              "pageUrl": "https://healthfirstin.com/albaplayer/the-most-common-gym-mistakes-ruining-your-progress/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -972,7 +936,7 @@
               "name": "Nelson Hysa - Agit Kabayel",
               "icon": "https://kosovari.online/wp-content/uploads/2026/11/Nelson-Hysa_1.webp",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/nelson-hysa-agit-kabayel",
+              "pageUrl": "https://healthfirstin.com/albaplayer/how-to-optimize-your-workouts-for-your-specific-goals/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
