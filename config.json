@@ -5,6 +5,13 @@
   "globalAlert": "",
   "sections": [
     {
+      "id": "my-channels",
+      "title": "Kanalet e mia",
+      "subtitle": "Lista personale",
+      "channelsUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/my_channels.json",
+      "items": []
+    },
+    {
       "id": "tv",
       "title": "Canali TV",
       "subtitle": "Shqip",
