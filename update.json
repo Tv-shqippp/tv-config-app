@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "3.3",
+  "versionCode": 16,
+  "versionName": "3.4",
   "apkUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk",
-  "releaseNotes": "Përmirësime sigurie dhe përditësim i shërbimeve."
+  "releaseNotes": "Përditësim i aplikacionit në versionin 3.4."
 }
