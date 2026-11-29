@@ -928,6 +928,78 @@
               "pageUrl": "https://sites.google.com/view/dailyroutineexercise/everton-liverpool",
               "referer": "https://kosovari.online/",
               "forceWeb": true
+            },
+            {
+              "id": "sport-sassuolo---napoli",
+              "name": "Sassuolo - Napoli",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-US_Sassuolo_Calcio_logo.s.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/sassuolo-napoli",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-sunderland---tottenham",
+              "name": "Sunderland - Tottenham",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Logo_Sunderland.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/sunderland-tottenham",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-deportivo-la-coruna---barcelona",
+              "name": "Deportivo La Coruna - Barcelona",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/RC_Deportivo_A_Coruna_logo_2026.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/deportivo-barcelona",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-arsenal---manchester-city",
+              "name": "Arsenal - Manchester City",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/egewtwtew.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/arsenal-man-city",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-formula-1---formula-1",
+              "name": "Formula 1 - Formula 1",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/03/formula-1-logo-png_seeklogo-330361.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/qatar-grand-prix",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-roma---monza",
+              "name": "Roma - Monza",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-AS_Roma_logo_2017.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/roma-monza",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-borussia-dortmund---bayer-leverkusen",
+              "name": "Borussia Dortmund - Bayer Leverkusen",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreyery.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/dortmund-leverkusen",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-como---juventus",
+              "name": "Como - Juventus",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/436436436.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/como-juventus",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
             }
           ]
         },
