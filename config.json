@@ -921,20 +921,20 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-borussia-dortmund---bayer-leverkusen",
-              "name": "Borussia Dortmund - Bayer Leverkusen",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreyery.png",
+              "id": "sport-besiktas---galatasaray",
+              "name": "Besiktas - Galatasaray",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/03/250px-BesiktasJK-Logo.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/dortmund-leverkusen",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/besiktas-galatasaray",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
             {
-              "id": "sport-como---juventus",
-              "name": "Como - Juventus",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/436436436.png",
+              "id": "sport-cagliari---milan",
+              "name": "Cagliari - Milan",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Cagliari_Calcio_1920.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/como-juventus",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/cagliari-milan",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
