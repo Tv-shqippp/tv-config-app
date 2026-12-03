@@ -997,7 +997,16 @@
               "name": "Juventus - Sassuolo",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/dfjdjfdjfj.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/juventus-sassuolo",
+              "pageUrl": "https://healthfirstin.com/albaplayer/how-daily-micro-habits-rebuild-your-immune-system/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-tottenham---fulham",
+              "name": "Tottenham - Fulham",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Tottenham_Hotspur.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/5-subtle-red-flags-your-body-is-sending-you/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
