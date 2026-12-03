@@ -991,6 +991,15 @@
               "pageUrl": "https://sites.google.com/view/dailyroutineexercise/barcelona-atletico-madrid",
               "referer": "https://kosovari.online/",
               "forceWeb": true
+            },
+            {
+              "id": "sport-juventus---sassuolo",
+              "name": "Juventus - Sassuolo",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/dfjdjfdjfj.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/juventus-sassuolo",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
             }
           ]
         },
