@@ -919,7 +919,44 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-al-nassr---al-qadsiah",
+              "name": "Al Nassr - Al Qadsiah",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Nassr_FC_Logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/al-nassr-al-qadsiah",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-bologna---roma",
+              "name": "Bologna - Roma",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-Bologna_F._1909_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/bologna-roma",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-bayern-munich---paderborn",
+              "name": "Bayern Munich - Paderborn",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreryerye.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/bayern-munich-paderborn",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-toulouse---psg",
+              "name": "Toulouse - PSG",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/04/Toulouse_FC_2018_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/toulouse-psg",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
