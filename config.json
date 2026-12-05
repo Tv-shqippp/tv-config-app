@@ -925,7 +925,34 @@
               "name": "Chelsea - Liverpool",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Chelsea_FC.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://healthfirstin.com/albaplayer/how-to-optimize-your-workouts-for-your-specific-goals/?serv=5",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/chelsea-liverpool",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-monza---como",
+              "name": "Monza - Como",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/AC_Monza_logo_2021.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/como/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-bayer-leverkusen---borussia-mnchengladbach",
+              "name": "Bayer Leverkusen - Borussia Mönchengladbach",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Bayer_04_Leverkusen_logo.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/leverkusen-hoffenheim/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-freiburg---hoffenheim",
+              "name": "Freiburg - Hoffenheim",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-SC_Freiburg_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/leverkusen-hoffenheim/",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -934,7 +961,7 @@
               "name": "Manchester United - Coventry City",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/Manchester_United_FC_crest.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/manunited-coventry",
+              "pageUrl": "https://healthfirstin.com/albaplayer/the-most-common-gym-mistakes-ruining-your-progress/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
