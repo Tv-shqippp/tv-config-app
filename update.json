@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "3.6",
+  "versionCode": 19,
+  "versionName": "3.7",
   "apkUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk",
-  "releaseNotes": "Përditësim i aplikacionit në versionin 3.6."
+  "releaseNotes": "Përditësim për Fire OS 5.1 (Android 5.1, API 22)."
 }
