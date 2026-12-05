@@ -921,15 +921,6 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-manchester-united---coventry-city",
-              "name": "Manchester United - Coventry City",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Manchester_United_FC_crest.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://healthfirstin.com/albaplayer/the-most-common-gym-mistakes-ruining-your-progress/?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-frosinone---inter",
               "name": "Frosinone - Inter",
               "icon": "https://kosovari.online/wp-content/uploads/2026/08/Frosinone_Calcio_logo.svg_.webp",
