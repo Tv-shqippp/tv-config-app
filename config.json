@@ -919,7 +919,71 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-chelsea---liverpool",
+              "name": "Chelsea - Liverpool",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Chelsea_FC.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/chelsea-liverpool",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-manchester-united---coventry-city",
+              "name": "Manchester United - Coventry City",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Manchester_United_FC_crest.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/manunited-coventry",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-frosinone---inter",
+              "name": "Frosinone - Inter",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/Frosinone_Calcio_logo.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/frosinone-inter",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-ufc---ufc",
+              "name": "UFC - UFC",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/ufc_PNG3.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/adesanya-and-roman-kopylov",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-napoli---lecce",
+              "name": "Napoli - Lecce",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-SSC_Napoli_2025_white_and.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/napoli-lecce",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-brentford---manchester-city",
+              "name": "Brentford - Manchester City",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/03/Brentford_FC_crest.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/brentford-man-city",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-barcelona---celta-vigo",
+              "name": "Barcelona - Celta Vigo",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/FC_Barcelona_crest.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/barcelona-celta",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
