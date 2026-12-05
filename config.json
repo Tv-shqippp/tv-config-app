@@ -921,24 +921,6 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-chelsea---liverpool",
-              "name": "Chelsea - Liverpool",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Chelsea_FC.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/chelsea-liverpool",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-monza---como",
-              "name": "Monza - Como",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/08/AC_Monza_logo_2021.svg_.webp",
-              "type": "dynamic_hls",
-              "pageUrl": "https://rda-travel.co.uk/izpp_player/como/",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-bayer-leverkusen---borussia-mnchengladbach",
               "name": "Bayer Leverkusen - Borussia Mönchengladbach",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Bayer_04_Leverkusen_logo.png",
@@ -953,6 +935,15 @@
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-SC_Freiburg_logo.svg_.png",
               "type": "dynamic_hls",
               "pageUrl": "https://rda-travel.co.uk/izpp_player/leverkusen-hoffenheim/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-monza---como",
+              "name": "Monza - Como",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/AC_Monza_logo_2021.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/como/",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
