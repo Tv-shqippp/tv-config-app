@@ -939,11 +939,29 @@
               "forceWeb": true
             },
             {
+              "id": "sport-newcastle---sunderland",
+              "name": "Newcastle - Sunderland",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/3840px-Newcastle_United_Logo.svg_-scaled.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/leverkusen-hoffenheim/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-everton---fulham",
+              "name": "Everton - Fulham",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Everton_FC_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/leverkusen-hoffenheim/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
               "id": "sport-schalke---borussia-dortmund",
               "name": "Schalke - Borussia Dortmund",
               "icon": "https://kosovari.online/wp-content/uploads/2026/08/FC_Schalke_04_Logo.svg_.webp",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/schalke-dortmund",
+              "pageUrl": "https://healthfirstin.com/albaplayer/why-your-sleep-schedule-controls-your-lifespan/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
