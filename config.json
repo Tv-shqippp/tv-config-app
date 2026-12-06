@@ -1,7 +1,7 @@
 {
-  "version": 2026111552,
+  "version": 2026111553,
   "communityCatalogAfter": "filma-shqip",
-  "updated": "2026-12-05T19:16:49Z",
+  "updated": "2026-12-06T01:37:51Z",
   "globalAlert": "",
   "sections": [
     {
@@ -811,7 +811,7 @@
           "name": "Top Channel",
           "icon": "https://i.ibb.co/ZRjw6nVd/TOP-CHANNEL-HD.png",
           "type": "hls",
-          "url": "https://kosovatv.live/api/hls.php?id=23&source=1",
+          "url": "https://kosovatv.live/api/hls.php?id=24&source=1",
           "referer": "https://kosovatv.live/",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
         },
