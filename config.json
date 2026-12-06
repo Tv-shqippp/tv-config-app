@@ -1,7 +1,7 @@
 {
-  "version": 2026111554,
+  "version": 2026111555,
   "communityCatalogAfter": "filma-shqip",
-  "updated": "2026-12-06T07:34:16Z",
+  "updated": "2026-12-06T13:24:09Z",
   "globalAlert": "",
   "sections": [
     {
@@ -17404,7 +17404,7 @@
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk2.png",
           "type": "hls",
           "referer": "https://kosovatv.live/",
-          "url": "https://kosovatv.live/api/hls_special_v33074.php?id=498&source=1",
+          "url": "https://kosovatv.live/api/hls.php?id=498&source=1",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
         },
         {
@@ -17413,7 +17413,7 @@
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk2hd.png",
           "type": "hls",
           "referer": "https://kosovatv.live/",
-          "url": "https://kosovatv.live/api/hls_special_v33074.php?id=498&source=1",
+          "url": "https://kosovatv.live/api/hls.php?id=498&source=1",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
         }
       ]
