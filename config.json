@@ -919,7 +919,80 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-formula-1---formula-1",
+              "name": "Formula 1 - Formula 1",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/03/formula-1-logo-png_seeklogo-330361.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/5-subtle-red-flags-your-body-is-sending-you/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-lazio---atalanta",
+              "name": "Lazio - Atalanta",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/S._Lazio_badge.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/how-daily-micro-habits-rebuild-your-immune-system/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-schalke---borussia-dortmund",
+              "name": "Schalke - Borussia Dortmund",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/FC_Schalke_04_Logo.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/schalke-dortmund",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-athletic-club---real-madrid",
+              "name": "Athletic Club - Real Madrid",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Club_Athletic_Bilbao_logo.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/athletic-bilbao-real-madrid",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-tottenham---arsenal",
+              "name": "Tottenham - Arsenal",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Tottenham_Hotspur.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/tottenham-arsenal",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-juventus---udinese",
+              "name": "Juventus - Udinese",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/dfjdjfdjfj.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/juventus-udinese",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-milan---parma",
+              "name": "Milan - Parma",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/eryreyeryy.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/milan-parma",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-atletico-madrid---betis",
+              "name": "Atletico Madrid - Betis",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reryery.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/atletico-madrid-betis",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
