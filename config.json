@@ -921,6 +921,24 @@
           "type": "group",
           "items": [
             {
+              "id": "sport-viking---feyenoord",
+              "name": "Viking - Feyenoord",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/09/Viking_FK_logo_2020.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/feyenoord/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-villarreal---sabah",
+              "name": "Villarreal - Sabah",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Villarreal_CF_logo-en.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/villareal/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
               "id": "sport-roma---sporting",
               "name": "Roma - Sporting",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-AS_Roma_logo_2017.svg_.png",
