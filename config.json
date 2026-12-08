@@ -1,7 +1,7 @@
 {
-  "version": 2026111558,
+  "version": 2026111559,
   "communityCatalogAfter": "filma-shqip",
-  "updated": "2026-12-08T13:40:11Z",
+  "updated": "2026-12-08T19:32:38Z",
   "globalAlert": "",
   "sections": [
     {
@@ -140,7 +140,7 @@
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/dukagjini.jpg",
           "type": "hls",
           "nowPlaying": "",
-          "url": "https://kosovatv.live/api/hls.php?id=13&source=1",
+          "url": "https://kosovatv.live/api/hls.php?id=14&source=1",
           "referer": "https://kosovatv.live/",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
         },
@@ -811,7 +811,7 @@
           "name": "Top Channel",
           "icon": "https://i.ibb.co/ZRjw6nVd/TOP-CHANNEL-HD.png",
           "type": "hls",
-          "url": "https://kosovatv.live/api/hls.php?id=23&source=1",
+          "url": "https://kosovatv.live/api/hls.php?id=24&source=1",
           "referer": "https://kosovatv.live/",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
         },
