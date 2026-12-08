@@ -921,29 +921,11 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-viking---feyenoord",
-              "name": "Viking - Feyenoord",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/09/Viking_FK_logo_2020.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://rda-travel.co.uk/izpp_player/feyenoord/",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-villarreal---sabah",
-              "name": "Villarreal - Sabah",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Villarreal_CF_logo-en.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://rda-travel.co.uk/izpp_player/villareal/",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-roma---sporting",
               "name": "Roma - Sporting",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-AS_Roma_logo_2017.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/roma-sporting",
+              "pageUrl": "https://healthfirstin.com/albaplayer/how-to-optimize-your-workouts-for-your-specific-goals/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -952,7 +934,7 @@
               "name": "Aston Villa - PSG",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/Aston_Villa_FC_new_crest.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/aston-villa-paris",
+              "pageUrl": "https://healthfirstin.com/albaplayer/a-beginners-guide-to-balancing-carbs-protein-and-fats/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -961,7 +943,7 @@
               "name": "Barcelona - Manchester City",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/FC_Barcelona_crest.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/barcelona-man-city",
+              "pageUrl": "https://healthfirstin.com/albaplayer/exactly-what-to-eat-before-and-after-your-workout/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -970,7 +952,7 @@
               "name": "Bayern Munich - Slavia",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreryerye.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/bayern-munich-slavia",
+              "pageUrl": "https://healthfirstin.com/albaplayer/why-active-recovery-builds-muscle-faster-than-daily-training/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -979,7 +961,16 @@
               "name": "Manchester United - Leipzig",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/Manchester_United_FC_crest.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/man-united-leipzig",
+              "pageUrl": "https://healthfirstin.com/albaplayer/the-most-common-gym-mistakes-ruining-your-progress/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-napoli---club-brugge",
+              "name": "Napoli - Club Brugge",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-SSC_Napoli_2025_white_and.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/feyenoord/",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
