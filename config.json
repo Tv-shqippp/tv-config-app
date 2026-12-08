@@ -973,6 +973,15 @@
               "pageUrl": "https://rda-travel.co.uk/izpp_player/feyenoord/",
               "referer": "https://kosovari.online/",
               "forceWeb": true
+            },
+            {
+              "id": "sport-aek---galatasaray",
+              "name": "AEK - Galatasaray",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/10/AEK_Athens_FC_logo.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://rda-travel.co.uk/izpp_player/villareal/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
             }
           ]
         },
