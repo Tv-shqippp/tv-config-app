@@ -919,7 +919,53 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-betis---como",
+              "name": "Betis - Como",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/03/1280px-Real_betis_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/betis-como",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-arsenal---real-madrid",
+              "name": "Arsenal - Real Madrid",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/egewtwtew.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/arsenal-real-madrid",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-borussia-dortmund---inter",
+              "name": "Borussia Dortmund - Inter",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreyery.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/dortmund-inter",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-lask---fenerbahce",
+              "name": "Lask - Fenerbahce",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/10/LASK-Logo_2023.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/lask-fenerbahce",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-liverpool---porto",
+              "name": "Liverpool - Porto",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Liverpool_FC.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/liverpool-porto",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
