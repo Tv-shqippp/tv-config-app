@@ -1,7 +1,7 @@
 {
-  "version": 2026111560,
+  "version": 2026111561,
   "communityCatalogAfter": "filma-shqip",
-  "updated": "2026-12-09T01:41:41Z",
+  "updated": "2026-12-09T19:31:33Z",
   "globalAlert": "",
   "sections": [
     {
@@ -820,7 +820,7 @@
           "name": "Klan TV",
           "icon": "https://i.ibb.co/RG27DppN/KLAN-TV-HD.png",
           "type": "hls",
-          "url": "https://kosovatv.live/api/hls.php?id=25&source=1",
+          "url": "https://kosovatv.live/api/hls.php?id=26&source=1",
           "referer": "https://kosovatv.live/",
           "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
         },
