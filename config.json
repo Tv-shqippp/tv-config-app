@@ -919,26 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-milan---sunderland",
-              "name": "Milan - Sunderland",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/eryreyeryy.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/milan-sunderland",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-bayer-leverkusen---besiktas",
-              "name": "Bayer Leverkusen - Besiktas",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Bayer_04_Leverkusen_logo.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/leverkusen-vs-besiktas",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
