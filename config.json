@@ -919,7 +919,44 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-hapoel---juventus",
+              "name": "Hapoel - Juventus",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/12/Logo-hapoel-positive.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/hapoel-juventus",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-anderlecht---hoffenheim",
+              "name": "Anderlecht - Hoffenheim",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/12/R.S.C._Anderlecht.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/anderlecht-hoffenheim",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-milan---sunderland",
+              "name": "Milan - Sunderland",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/eryreyeryy.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/milan-sunderland",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-bayer-leverkusen---besiktas",
+              "name": "Bayer Leverkusen - Besiktas",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Bayer_04_Leverkusen_logo.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/leverkusen-vs-besiktas",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
