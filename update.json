@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.7",
+  "versionCode": 20,
+  "versionName": "3.8",
   "apkUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk",
-  "releaseNotes": "Përditësim për Fire OS 5.1 (Android 5.1, API 22)."
+  "releaseNotes": "Lista e kanaleve gjatë transmetimit, me grupe dhe navigim nga telekomanda. Logo të reja dhe serverë alternativë për kanalet TV."
 }
