@@ -919,7 +919,17 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-tyson-fury---anthony-joshua",
+              "name": "Tyson Fury - Anthony Joshua",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/12/c9fe3e18-e0b2-4613-9a94-b9fa84d27000.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://kosovari.online/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
