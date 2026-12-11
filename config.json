@@ -1875,21 +1875,21 @@
           "name": "Rrugët e Lirisë",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/rrugeteliris.jpg",
           "type": "hls",
-          "lastTry": "2026-12-04T20:34:57+00:00",
+          "lastTry": "2026-12-11T20:47:16+00:00",
           "url": "",
           "videoId": "9_9FQH2CeAA",
           "videoTitle": "Rrugët e Lirisë-Episodi 100(Tregime të Vjetra)",
           "state": "vod",
           "linkUpdated": "2026-11-06T20:50:05+00:00",
           "week": "2026-11-06T20:00:00+01:00",
-          "recheck": "2026-12-04T20:00:00+01:00"
+          "recheck": "2026-12-11T20:00:00+01:00"
         },
         {
           "id": "bashkallajk",
           "name": "Bashkallajk",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bashkallajk.jpg",
           "type": "hls",
-          "lastTry": "2026-12-11T19:54:08+00:00",
+          "lastTry": "2026-12-11T20:47:16+00:00",
           "url": "",
           "videoId": "3QfxTWNJ-LQ",
           "videoTitle": "\"Tevidja Balerinë\" - Episodi 181 - Bashkallajk",
@@ -6162,7 +6162,7 @@
           "videoTitle": "Seriali \"Kojshillak\" - Episodi 10",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/wNpJbPl36A8/hqdefault.jpg",
-          "lastDiscovery": "2026-12-11T19:54:08+00:00"
+          "lastDiscovery": "2026-12-11T20:47:16+00:00"
         },
         {
           "id": "ne-kerkim-te-shpreses",
@@ -6174,7 +6174,7 @@
           "videoTitle": "Në kërkim të Shpresës - Episodi 35 | Serial Shqip",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/A-s-5Nfe_xo/hqdefault.jpg",
-          "lastDiscovery": "2026-12-11T19:54:08+00:00"
+          "lastDiscovery": "2026-12-11T20:47:16+00:00"
         },
         {
           "id": "gruaja",
@@ -6186,7 +6186,7 @@
           "videoTitle": "SERIALI GRUAJA – EPISODI 8 | Serial Shqip (Film Shqip)",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/0VfXtzT9D18/hqdefault.jpg",
-          "lastDiscovery": "2026-12-11T19:54:08+00:00"
+          "lastDiscovery": "2026-12-11T20:47:16+00:00"
         },
         {
           "id": "shpija-e-nuses",
@@ -6198,7 +6198,7 @@
           "videoTitle": "SHPIJA E NUSES - Episodi 39 (Tregime Popullore)",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/qb4v5xggY7Y/hqdefault.jpg",
-          "lastDiscovery": "2026-12-11T19:54:08+00:00"
+          "lastDiscovery": "2026-12-11T20:47:16+00:00"
         },
         {
           "id": "o-sa-mire",
