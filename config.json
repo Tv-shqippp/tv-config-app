@@ -919,7 +919,62 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-borussia-dortmund---augsburg",
+              "name": "Borussia Dortmund - Augsburg",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreyery.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/dortmund-augsburg",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-liverpool---leeds-united",
+              "name": "Liverpool - Leeds United",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Liverpool_FC.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/liverpool-leeds",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-manchester-city---chelsea",
+              "name": "Manchester City - Chelsea",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Manchester_City_FC_badge.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/man-city-chelsea",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-malaga---barcelona",
+              "name": "Malaga - Barcelona",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/Malaga_CF.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/malaga-barcelona",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-al-nassr---al-shabab",
+              "name": "Al Nassr - Al Shabab",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Nassr_FC_Logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/al-nassr-al-shabab",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-como---bologna",
+              "name": "Como - Bologna",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/436436436.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/como-bologna",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
