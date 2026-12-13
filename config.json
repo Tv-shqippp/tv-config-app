@@ -1935,13 +1935,13 @@
           "name": "Logjikonomia",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/logjikonomia.jpg",
           "type": "hls",
-          "lastTry": "2026-12-13T20:25:06+00:00",
+          "lastTry": "2026-12-13T21:18:09+00:00",
           "url": "",
-          "videoId": "lLrSEPGlCBM",
-          "videoTitle": "“REPERAT E DUKAGJINIT” - Logjikonomia- Episodi 153",
+          "videoId": "D8IPKkP7k7E",
+          "videoTitle": "“STUDENTI I DOBËT ME DIPLOMË”- Logjikonomia- Episodi 158",
           "state": "vod",
-          "linkUpdated": "2026-11-08T21:57:45+00:00",
-          "week": "2026-11-08T20:45:00+01:00",
+          "linkUpdated": "2026-12-13T21:18:09+00:00",
+          "week": "2026-12-13T20:45:00+01:00",
           "recheck": "2026-11-08T20:45:00+01:00"
         },
         {
@@ -6180,7 +6180,7 @@
           "videoTitle": "Seriali \"Kojshillak\" - Episodi 10",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/wNpJbPl36A8/hqdefault.jpg",
-          "lastDiscovery": "2026-12-13T20:25:06+00:00"
+          "lastDiscovery": "2026-12-13T21:18:09+00:00"
         },
         {
           "id": "ne-kerkim-te-shpreses",
@@ -6192,7 +6192,7 @@
           "videoTitle": "Në kërkim të Shpresës - Episodi 36 | Serial Shqip",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/A-s-5Nfe_xo/hqdefault.jpg",
-          "lastDiscovery": "2026-12-13T20:25:06+00:00"
+          "lastDiscovery": "2026-12-13T21:18:09+00:00"
         },
         {
           "id": "gruaja",
@@ -6204,7 +6204,7 @@
           "videoTitle": "SERIALI GRUAJA – EPISODI 9 | Serial Shqip (Film Shqip)",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/0VfXtzT9D18/hqdefault.jpg",
-          "lastDiscovery": "2026-12-13T20:25:06+00:00"
+          "lastDiscovery": "2026-12-13T21:18:09+00:00"
         },
         {
           "id": "shpija-e-nuses",
@@ -6216,7 +6216,7 @@
           "videoTitle": "SHPIJA E NUSES - Episodi 40 (Tregimet Popullore)",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/qb4v5xggY7Y/hqdefault.jpg",
-          "lastDiscovery": "2026-12-13T20:25:06+00:00"
+          "lastDiscovery": "2026-12-13T21:18:09+00:00"
         },
         {
           "id": "o-sa-mire",
