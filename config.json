@@ -921,15 +921,6 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-lazio---roma",
-              "name": "Lazio - Roma",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/S._Lazio_badge.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/lazio-roma",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-inter---torino",
               "name": "Inter - Torino",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyeryery.png",
