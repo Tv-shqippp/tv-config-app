@@ -919,7 +919,17 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-lazio---roma",
+              "name": "Lazio - Roma",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/S._Lazio_badge.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/why-active-recovery-builds-muscle-faster-than-daily-training/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
