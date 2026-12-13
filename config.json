@@ -925,7 +925,7 @@
               "name": "Inter - Torino",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyeryery.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://healthfirstin.com/albaplayer/how-to-optimize-your-workouts-for-your-specific-goals/?serv=5",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/inter-torino",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -944,6 +944,15 @@
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Logo_TSG_Hoffenheim.svg_.png",
               "type": "dynamic_hls",
               "pageUrl": "https://sites.google.com/view/dailyroutineexercise/hoffenheim-bayern-munich",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-fenerbahce---trabzonspor",
+              "name": "Fenerbahce - Trabzonspor",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Fenerbahce.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/why-active-recovery-builds-muscle-faster-than-daily-training/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
