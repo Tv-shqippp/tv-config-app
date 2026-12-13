@@ -921,51 +921,6 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-inter---torino",
-              "name": "Inter - Torino",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyeryery.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/inter-torino",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-arsenal---bournemouth",
-              "name": "Arsenal - Bournemouth",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/egewtwtew.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/arsenal-bournemouth",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-hoffenheim---bayern-munich",
-              "name": "Hoffenheim - Bayern Munich",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Logo_TSG_Hoffenheim.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/hoffenheim-bayern-munich",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-fenerbahce---trabzonspor",
-              "name": "Fenerbahce - Trabzonspor",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Fenerbahce.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/fenerbahce-trabzonspor",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-napoli---milan",
-              "name": "Napoli - Milan",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-SSC_Napoli_2025_white_and.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/napoli-milan",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-crystal-palace---manchester-united",
               "name": "Crystal Palace - Manchester United",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Crystal_Palace_FC_logo_20.png",
@@ -975,11 +930,20 @@
               "forceWeb": true
             },
             {
+              "id": "sport-napoli---milan",
+              "name": "Napoli - Milan",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-SSC_Napoli_2025_white_and.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/the-most-common-gym-mistakes-ruining-your-progress/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
               "id": "sport-real-madrid---osasuna",
               "name": "Real Madrid - Osasuna",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/hhfhfdhfdre.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/real-madrid-osasuna",
+              "pageUrl": "https://healthfirstin.com/albaplayer/exactly-what-to-eat-before-and-after-your-workout/?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
