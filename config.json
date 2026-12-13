@@ -925,7 +925,61 @@
               "name": "Lazio - Roma",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/S._Lazio_badge.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://healthfirstin.com/albaplayer/why-active-recovery-builds-muscle-faster-than-daily-training/?serv=5",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/lazio-roma",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-inter---torino",
+              "name": "Inter - Torino",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyeryery.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/how-to-optimize-your-workouts-for-your-specific-goals/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-arsenal---bournemouth",
+              "name": "Arsenal - Bournemouth",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/egewtwtew.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://healthfirstin.com/albaplayer/why-your-sleep-schedule-controls-your-lifespan/?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-hoffenheim---bayern-munich",
+              "name": "Hoffenheim - Bayern Munich",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Logo_TSG_Hoffenheim.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/hoffenheim-bayern-munich",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-napoli---milan",
+              "name": "Napoli - Milan",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-SSC_Napoli_2025_white_and.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/napoli-milan",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-crystal-palace---manchester-united",
+              "name": "Crystal Palace - Manchester United",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Crystal_Palace_FC_logo_20.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/crystal-palace-man-united",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-real-madrid---osasuna",
+              "name": "Real Madrid - Osasuna",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/hhfhfdhfdre.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/real-madrid-osasuna",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
