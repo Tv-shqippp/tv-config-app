@@ -919,35 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-crystal-palace---manchester-united",
-              "name": "Crystal Palace - Manchester United",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Crystal_Palace_FC_logo_20.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://healthfirstin.com/albaplayer/a-beginners-guide-to-balancing-carbs-protein-and-fats/?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-napoli---milan",
-              "name": "Napoli - Milan",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-SSC_Napoli_2025_white_and.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/napoli-milan",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-real-madrid---osasuna",
-              "name": "Real Madrid - Osasuna",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/hhfhfdhfdre.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/real-madrid-osasuna",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
