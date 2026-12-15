@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.8",
+  "versionCode": 31,
+  "versionName": "5.0.8",
   "apkUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk",
-  "releaseNotes": "Lista e kanaleve gjatë transmetimit, me grupe dhe navigim nga telekomanda. Logo të reja dhe serverë alternativë për kanalet TV."
+  "releaseNotes": "Faqja kryesore e rinovuar, kanalet e preferuara dhe programi televiziv për 24 orët e ardhshme. Kalendar sportiv me rezultate dhe lojëra të reja."
 }
