@@ -919,26 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-real-zaragoza---barcelona",
-              "name": "Real Zaragoza - Barcelona",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/12/Real_Zaragoza_logo.svg_.webp",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/zaragoza-barcelona",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-manchester-city---bradford-city",
-              "name": "Manchester City - Bradford City",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Manchester_City_FC_badge.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/mancity.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
