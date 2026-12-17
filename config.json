@@ -919,7 +919,26 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-real-avila---real-madrid",
+              "name": "Real Avila - Real Madrid",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/12/Real_Avila_CF_logo.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://livetestyes.blogspot.com/p/torres-del-paine-national-park_01657501090.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-braga---egnatia",
+              "name": "Braga - Egnatia",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/04/S.C._Braga_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://livetestyes.blogspot.com/p/monteverde-cloud-forest-reserve-in.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
