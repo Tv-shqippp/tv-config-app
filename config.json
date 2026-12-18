@@ -937,6 +937,33 @@
               "pageUrl": "https://sites.google.com/view/dailyroutineexercise/braga-egnatia",
               "referer": "https://kosovari.online/",
               "forceWeb": true
+            },
+            {
+              "id": "sport-frosinone---lazio",
+              "name": "Frosinone - Lazio",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/Frosinone_Calcio_logo.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/frosinone-lazio",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-bayern-munich---werder-bremen",
+              "name": "Bayern Munich - Werder Bremen",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreryerye.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://livetestyes.blogspot.com/p/mancity.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-lecce---inter",
+              "name": "Lecce - Inter",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/US_Lecce_crest.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://livetestyes.blogspot.com/p/torres-del-paine-national-park_01657501090.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
             }
           ]
         },
