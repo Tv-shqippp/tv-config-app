@@ -921,47 +921,11 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-frosinone---lazio",
-              "name": "Frosinone - Lazio",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/08/Frosinone_Calcio_logo.svg_.webp",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/frosinone-lazio",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-bayern-munich---werder-bremen",
-              "name": "Bayern Munich - Werder Bremen",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyreryerye.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/bayern-munich-werder",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-lecce---inter",
-              "name": "Lecce - Inter",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/US_Lecce_crest.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/lecce-inter",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-manchester-city---hull-city",
-              "name": "Manchester City - Hull City",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Manchester_City_FC_badge.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/man-city-hull-city",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-liverpool---tottenham",
               "name": "Liverpool - Tottenham",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Liverpool_FC.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/liverpool-tottenham",
+              "pageUrl": "https://livetestyes.blogspot.com/p/driving-pacific-coast-highway.html?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -970,7 +934,7 @@
               "name": "Leipzig - Borussia Dortmund",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/RB_Leipzig_2014_logo.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/leipzig-dortmund",
+              "pageUrl": "https://livetestyes.blogspot.com/p/mancity.html?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -979,7 +943,7 @@
               "name": "Milan - Como",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/eryreyeryy.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/milan-como",
+              "pageUrl": "https://livetestyes.blogspot.com/p/monteverde-cloud-forest-reserve-in.html?serv=3",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
