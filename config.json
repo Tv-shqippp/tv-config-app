@@ -921,24 +921,6 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-real-avila---real-madrid",
-              "name": "Real Avila - Real Madrid",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/12/Real_Avila_CF_logo.svg_.webp",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/real-avila-real-madrid",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-braga---egnatia",
-              "name": "Braga - Egnatia",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/04/S.C._Braga_logo.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/braga-egnatia",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-frosinone---lazio",
               "name": "Frosinone - Lazio",
               "icon": "https://kosovari.online/wp-content/uploads/2026/08/Frosinone_Calcio_logo.svg_.webp",
@@ -962,6 +944,60 @@
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/US_Lecce_crest.svg_.png",
               "type": "dynamic_hls",
               "pageUrl": "https://sites.google.com/view/dailyroutineexercise/lecce-inter",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-manchester-city---hull-city",
+              "name": "Manchester City - Hull City",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/1280px-Manchester_City_FC_badge.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/man-city-hull-city",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-liverpool---tottenham",
+              "name": "Liverpool - Tottenham",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Liverpool_FC.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/liverpool-tottenham",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-leipzig---borussia-dortmund",
+              "name": "Leipzig - Borussia Dortmund",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/RB_Leipzig_2014_logo.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/leipzig-dortmund",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-milan---como",
+              "name": "Milan - Como",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/eryreyeryy.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/milan-como",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-roma---juventus",
+              "name": "Roma - Juventus",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-AS_Roma_logo_2017.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/juventus-roma",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-barcelona---real-sociedad",
+              "name": "Barcelona - Real Sociedad",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/FC_Barcelona_crest.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/barcelona-real-sociedad",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
