@@ -919,26 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-roma---juventus",
-              "name": "Roma - Juventus",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-AS_Roma_logo_2017.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/monteverde-cloud-forest-reserve-in.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-barcelona---real-sociedad",
-              "name": "Barcelona - Real Sociedad",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/FC_Barcelona_crest.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/torres-del-paine-national-park_01657501090.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
