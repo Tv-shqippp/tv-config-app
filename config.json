@@ -1939,13 +1939,13 @@
           "name": "Nusja me shkollë",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/nusjameshkoll.jpg",
           "type": "hls",
-          "lastTry": "2026-12-13T00:06:49+00:00",
+          "lastTry": "2026-12-19T20:05:54+00:00",
           "url": "",
-          "videoId": "qMsnOB7xsFM",
-          "videoTitle": "Nusja me shkollë - Episoda 86 (Tregim Popullor)",
+          "videoId": "-sq3X9yXgZA",
+          "videoTitle": "Nusja me shkollë - Episoda 89 (Tregim Popullor)",
           "state": "vod",
-          "linkUpdated": "2026-11-28T21:20:54+00:00",
-          "week": "2026-11-28T20:30:00+01:00",
+          "linkUpdated": "2026-12-19T20:05:54+00:00",
+          "week": "2026-12-19T20:30:00+01:00",
           "recheck": "2026-11-14T20:30:00+01:00"
         },
         {
@@ -6198,7 +6198,7 @@
           "videoTitle": "Seriali \"Kojshillak\" - Episodi 10",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/wNpJbPl36A8/hqdefault.jpg",
-          "lastDiscovery": "2026-12-19T18:55:03+00:00"
+          "lastDiscovery": "2026-12-19T20:05:54+00:00"
         },
         {
           "id": "ne-kerkim-te-shpreses",
@@ -6210,7 +6210,7 @@
           "videoTitle": "Në kërkim të Shpresës - Episodi 36 | Serial Shqip",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/A-s-5Nfe_xo/hqdefault.jpg",
-          "lastDiscovery": "2026-12-19T18:55:03+00:00"
+          "lastDiscovery": "2026-12-19T20:05:54+00:00"
         },
         {
           "id": "gruaja",
@@ -6222,7 +6222,7 @@
           "videoTitle": "SERIALI GRUAJA – EPISODI 9 | Serial Shqip (Film Shqip)",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/0VfXtzT9D18/hqdefault.jpg",
-          "lastDiscovery": "2026-12-19T18:55:03+00:00"
+          "lastDiscovery": "2026-12-19T20:05:54+00:00"
         },
         {
           "id": "shpija-e-nuses",
@@ -6234,7 +6234,7 @@
           "videoTitle": "SHPIJA E NUSES - Episodi 41 (Tregime Popullore)",
           "state": "vod",
           "icon": "https://i.ytimg.com/vi/qb4v5xggY7Y/hqdefault.jpg",
-          "lastDiscovery": "2026-12-19T18:55:03+00:00"
+          "lastDiscovery": "2026-12-19T20:05:54+00:00"
         },
         {
           "id": "o-sa-mire",
