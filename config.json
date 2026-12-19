@@ -921,38 +921,11 @@
           "type": "group",
           "items": [
             {
-              "id": "sport-liverpool---tottenham",
-              "name": "Liverpool - Tottenham",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Liverpool_FC.svg_.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/driving-pacific-coast-highway.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-leipzig---borussia-dortmund",
-              "name": "Leipzig - Borussia Dortmund",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/RB_Leipzig_2014_logo.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/mancity.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-milan---como",
-              "name": "Milan - Como",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/eryreyeryy.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/monteverde-cloud-forest-reserve-in.html?serv=3",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
               "id": "sport-roma---juventus",
               "name": "Roma - Juventus",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/960px-AS_Roma_logo_2017.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/juventus-roma",
+              "pageUrl": "https://livetestyes.blogspot.com/p/monteverde-cloud-forest-reserve-in.html?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             },
@@ -961,7 +934,7 @@
               "name": "Barcelona - Real Sociedad",
               "icon": "https://kosovari.online/wp-content/uploads/2026/02/FC_Barcelona_crest.svg_.png",
               "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/dailyroutineexercise/barcelona-real-sociedad",
+              "pageUrl": "https://livetestyes.blogspot.com/p/torres-del-paine-national-park_01657501090.html?serv=5",
               "referer": "https://kosovari.online/",
               "forceWeb": true
             }
