@@ -919,26 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-atalanta---napoli",
-              "name": "Atalanta - Napoli",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/reyrere.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/monteverde-cloud-forest-reserve-in.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-deportivo-la-coruna---real-madrid",
-              "name": "Deportivo La Coruna - Real Madrid",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/08/RC_Deportivo_A_Coruna_logo_2026.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://livetestyes.blogspot.com/p/torres-del-paine-national-park_01657501090.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
