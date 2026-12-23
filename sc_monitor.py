@@ -1,4 +1,4 @@
-"""Check public announcements. Only explicit manual approval can change sc_domain.txt."""
+"""Check public announcements and synchronize both TV settings after approval."""
 import json
 import os
 import re
@@ -11,6 +11,7 @@ from bs4 import BeautifulSoup
 CHANNEL = "streaming_community"
 DOMAIN = re.compile(r"streaming-community\.[a-z]{2,24}")
 CONFIG = Path("sc_domain.txt")
+REMOTE = Path("remote.json")
 
 
 def latest(html):
@@ -51,12 +52,20 @@ def main():
         if response.url.split("?")[0].rstrip("/") != f"https://t.me/s/{CHANNEL}":
             raise ValueError("Redirect Telegram inatteso")
         number, host = latest(response.read().decode("utf-8"))
+    remote = json.loads(REMOTE.read_text(encoding="utf-8-sig"))
+    if remote.get("version") != 1 or not isinstance(remote.get("domains", {}), dict):
+        raise ValueError("Formato remote.json non supportato")
+    domains = remote.setdefault("domains", {})
+    primary = domains.get("streamingCommunity", "")
+    if not isinstance(primary, str):
+        raise ValueError("Dominio StreamingCommunity non valido in remote.json")
     old = CONFIG.read_text(encoding="utf-8-sig").strip()
     new = f"https://{host}/"
     title = f"StreamingCommunity #{number} - {host}"
     body = (f"[Annuncio Telegram](https://t.me/{CHANNEL}/{number})\n\n"
-            f"Configurazione attuale: `{old}`\n\nProposta: `{new}`\n\n")
-    changed = old.rstrip("/") != new.rstrip("/")
+            f"remote.json: `{primary or 'non impostato'}`\n\n"
+            f"sc_domain.txt: `{old}`\n\nProposta per entrambi: `{new}`\n\n")
+    changed = any(url not in (new, new[:-1]) for url in (primary, old))
     if changed:
         body += ("Verifica il dominio prima di distribuirlo alle TV. Per approvare, apri "
                  f"[Actions](https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/sc-monitor.yml), "
@@ -70,6 +79,11 @@ def main():
     if not changed:
         return
     if apply:
+        domains["streamingCommunity"] = new
+        data = (json.dumps(remote, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
+        if len(data) > 32768:
+            raise ValueError("remote.json supera il limite di lettura dell'app")
+        REMOTE.write_bytes(data)
         CONFIG.write_text(new + "\n", encoding="utf-8")
         return
     issues = json.loads(gh("api", "repos/{owner}/{repo}/issues?state=all&per_page=100"

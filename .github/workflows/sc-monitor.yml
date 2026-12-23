@@ -40,10 +40,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git diff --quiet -- sc_domain.txt && exit 0
+          git diff --quiet -- remote.json sc_domain.txt && exit 0
           gh auth setup-git
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sc_domain.txt
+          git add -- remote.json sc_domain.txt
           git commit -m "Aggiorna dominio StreamingCommunity confermato"
           git push origin HEAD:main
