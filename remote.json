@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "domains": {
+    "filma24": "",
+    "streamingCommunity": ""
+  },
+  "announcement": {
+    "id": "",
+    "title": "",
+    "message": ""
+  },
+  "maintenance": {},
+  "hiddenSections": [],
+  "featuredSeries": [],
+  "theme": "default"
+}
