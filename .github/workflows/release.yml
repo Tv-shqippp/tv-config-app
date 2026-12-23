@@ -1,0 +1,66 @@
+name: Pubblica APK verificato
+on:
+  workflow_dispatch:
+    inputs:
+      blob:
+        description: SHA del blob APK
+        required: true
+      notes:
+        description: Note di rilascio
+        required: true
+      mandatory:
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: config-update
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verifica firma, pacchetto e versione prima del commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BLOB: ${{ inputs.blob }}
+          NOTES: ${{ inputs.notes }}
+          MANDATORY: ${{ inputs.mandatory }}
+        shell: python
+        run: |
+          import os, re, json, subprocess, pathlib, base64
+          def require(test, name):
+              if not test: raise ValueError(name)
+          def api(path, body=None):
+              cmd = ['gh','api','repos/'+os.environ['GITHUB_REPOSITORY']+'/'+path]
+              if path.startswith('git/refs/'): cmd += ['-X','PATCH']
+              if body is not None: cmd += ['--input','-']
+              return json.loads(subprocess.check_output(cmd,input=json.dumps(body).encode() if body is not None else None))
+          blob = os.environ['BLOB']
+          require(re.fullmatch('[a-f0-9]{40}',blob),'SHA')
+          info = api('git/blobs/'+blob)
+          require(info['size'] < 90*1024*1024 and info['sha']==blob,'Dimensione')
+          pathlib.Path('release.apk').write_bytes(base64.b64decode(info['content']))
+          sdk = pathlib.Path(os.environ['ANDROID_HOME'])/'build-tools'
+          tools = max((x for x in sdk.iterdir() if (x/'apksigner').exists() and (x/'aapt').exists()), key=lambda x:x.name)
+          def run(tool,*args):
+              return subprocess.check_output([str(tools/tool),*args,'release.apk'],text=True)
+          cert = run('apksigner','verify','--print-certs')
+          require(re.findall(r'^Signer #\d+ certificate SHA-256 digest: (\w+)$',cert,re.M)==['efdbdcaa87b5a8bf7cc30416f866691cfac97d8a9711e3526f858b2f9b0c00df'],'Firma non valida')
+          manifest = run('aapt','dump','badging')
+          match = re.search(r"^package: name='com\.example\.shqipkosovatv' versionCode='(\d+)' versionName='([a-zA-Z0-9._-]+)'",manifest,re.M)
+          require(match and 'application-debuggable' not in manifest,'Pacchetto non valido')
+          head = api('git/ref/heads/main')['object']['sha']
+          update = json.loads(base64.b64decode(api('contents/update.json?ref='+head)['content']))
+          code,name=int(match[1]),match[2]
+          require(code > int(update['versionCode']),'Versione già pubblicata')
+          update.update(versionCode=code,versionName=name,releaseNotes=os.environ['NOTES'],mandatory=os.environ['MANDATORY']=='true',
+                        apkUrl='https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk')
+          base = api('git/commits/'+head)['tree']['sha']
+          tree = api('git/trees',{'base_tree':base,'tree':[
+              dict(path='app-release.apk',mode='100644',type='blob',sha=blob),
+              dict(path='update.json',mode='100644',type='blob',content=json.dumps(update,indent=2,ensure_ascii=False)+'\n')]})
+          commit = api('git/commits',dict(message='Pubblica ShqipKosovaTV '+name,tree=tree['sha'],parents=[head]))
+          api('git/refs/heads/main',dict(sha=commit['sha'],force=False))
