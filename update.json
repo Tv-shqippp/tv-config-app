@@ -1,6 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "5.0.8",
+  "versionCode": 33,
+  "versionName": "5.0.10",
   "apkUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk",
-  "releaseNotes": "Faqja kryesore e rinovuar, kanalet e preferuara dhe programi televiziv për 24 orët e ardhshme. Kalendar sportiv me rezultate dhe lojëra të reja."
+  "releaseNotes": "Big Brother tani ka katër kanale nga Kosova dhe Shqipëria. Mund të ndërroni serverin gjatë shikimit. Lista e kanaleve dhe renditja e serverëve përditësohen pa pasur nevojë të instaloni një version të ri.",
+  "mandatory": false
 }
