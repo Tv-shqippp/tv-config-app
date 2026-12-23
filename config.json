@@ -1,7 +1,7 @@
 {
-  "version": 2026111577,
+  "version": 2026111578,
   "communityCatalogAfter": "filma-shqip",
-  "updated": "2026-12-20T05:13:40Z",
+  "updated": "2026-12-23T22:01:41Z",
   "globalAlert": "",
   "sections": [
     {
@@ -17386,45 +17386,88 @@
     },
     {
       "id": "bbvk-group",
-      "title": "Big Brother VIP Kosova",
-      "subtitle": "BBVK Live 24/7",
-      "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk.jpg",
+      "title": "Big Brother",
+      "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/big-brother.png",
       "items": [
         {
           "id": "bbvk-kanali-1",
-          "name": "Kanali 1",
-          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk1.png",
+          "managedServers": true,
+          "name": "BBKS 1",
+          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbks1.png",
           "type": "hls",
           "referer": "https://kosovatv.live/",
           "url": "https://kosovatv.live/api/hls_special_v33074.php?id=497&source=1",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
-        },
-        {
-          "id": "bbvk-kanali-1-hd",
-          "name": "Kanali 1 HD",
-          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk1hd.png",
-          "type": "hls",
-          "referer": "https://kosovatv.live/",
-          "url": "https://kosovatv.live/api/hls_special_v33074.php?id=497&source=1",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+          "ohaServers": [
+            {
+              "id": "1685539822",
+              "name": "BIG BROTHER 1 KOSOVA (7)"
+            },
+            {
+              "id": "2757997483",
+              "name": "BIG BROTHER 1 (1)"
+            }
+          ]
         },
         {
           "id": "bbvk-kanali-2",
-          "name": "Kanali 2",
-          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk2.png",
+          "managedServers": true,
+          "name": "BBKS 2",
+          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbks2.png",
           "type": "hls",
           "referer": "https://kosovatv.live/",
           "url": "https://kosovatv.live/api/hls_special_v33074.php?id=498&source=1",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+          "ohaServers": [
+            {
+              "id": "334076190",
+              "name": "BIG BROTHER 2 KOSOVA (7)"
+            },
+            {
+              "id": "3821259131",
+              "name": "BIG BROTHER 2 (1)"
+            }
+          ]
         },
         {
-          "id": "bbvk-kanali-2-hd",
-          "name": "Kanali 2 HD",
-          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbvk2hd.png",
-          "type": "hls",
-          "referer": "https://kosovatv.live/",
-          "url": "https://kosovatv.live/api/hls_special_v33074.php?id=498&source=1",
-          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+          "id": "big-brother-albania",
+          "managedServers": true,
+          "name": "BBAL 1",
+          "type": "oha_live",
+          "subtitle": "Drejtpërdrejt",
+          "pageUrl": "https://s365z2.bbvipal.net/player1.php",
+          "state": "live",
+          "country": "AL",
+          "ohaServers": [
+            {
+              "id": "bbvipal-1",
+              "name": "BBAL 1 HD",
+              "provider": "BBVIPAL"
+            },
+            {
+              "id": "2550632094",
+              "name": "BIG BROTHER (1)"
+            }
+          ],
+          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbal1.png"
+        },
+        {
+          "id": "big-brother-albania-2",
+          "managedServers": true,
+          "name": "BBAL 2",
+          "type": "oha_live",
+          "subtitle": "Drejtpërdrejt",
+          "pageUrl": "https://s365z2.bbvipal.net/player2.php",
+          "state": "live",
+          "country": "AL",
+          "ohaServers": [
+            {
+              "id": "bbvipal-2",
+              "name": "BBAL 2 HD",
+              "provider": "BBVIPAL"
+            }
+          ],
+          "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbal2.png"
         }
       ]
     },

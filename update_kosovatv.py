@@ -219,6 +219,19 @@ def merge(config, report):
         if parsed.scheme != "https" or parsed.netloc != "kosovatv.live" or not parsed.path.startswith("/api/hls"):
             raise ValueError(f"URL relay non valido per {key}")
         items = [n for n in nodes if n.get("id") in ids]
+        if parent_id == "bbvk-group":
+            # Never recreate a deleted channel or overwrite a manually selected source.
+            for item in items:
+                def auto_relay(value):
+                    return (value or "").startswith(BASE + "api/hls")
+                if auto_relay(item.get("url")) or not item.get("managedServers"):
+                    item.update(type="hls", url=url, referer=BASE, userAgent=UA)
+                    for field in ("pageUrl", "forceWeb", "externalBrowser"):
+                        item.pop(field, None)
+                for server in item.get("ohaServers", []):
+                    if auto_relay(server.get("directUrl")):
+                        server["directUrl"] = url
+            continue
         if not items:
             parent = next((n for n in nodes if n.get("id") == parent_id), None)
             if parent is None:
