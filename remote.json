@@ -2,7 +2,7 @@
   "version": 1,
   "domains": {
     "filma24": "",
-    "streamingCommunity": ""
+    "streamingCommunity": "https://streaming-community.promo/"
   },
   "announcement": {
     "id": "",

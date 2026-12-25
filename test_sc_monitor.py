@@ -9,6 +9,29 @@ def post(n, value):
 
 
 class MonitorTest(unittest.TestCase):
+    def test_retry_timeout(self):
+        from unittest.mock import patch, MagicMock
+        import sc_monitor as monitor
+        response = MagicMock()
+        response.__enter__.return_value.url = "https://t.me/s/streaming_community"
+        response.__enter__.return_value.read.return_value = post(103, "streaming-community.test").encode()
+        with patch.object(monitor, "urlopen", side_effect=[TimeoutError(), response]), \
+                patch.object(monitor.time, "sleep") as sleep:
+            self.assertEqual(monitor.announcement(), (103, "streaming-community.test"))
+            sleep.assert_called_once()
+
+    def test_short_link_label(self):
+        link = '<a href="https://streaming-community.test/">streaming-community</a>'
+        html = post(103, link).replace("streaming-community.old",
+            '<a href="https://streaming-community.old/">streaming-community.old</a>')
+        self.assertEqual(latest(html), (103, "streaming-community.test"))
+        for bad in (link + link, link.replace(".test/", ".test/path"),
+                    link.replace(".test/", ".test.evil/"), link.replace("https:", "http:"),
+                    link.replace("community</a>", "community.old</a>"),
+                    link.replace("community.test/", "community.test@evil.example/")):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                latest(post(103, bad))
+
     def test_latest(self):
         html = post(10, '<a>streaming-community.test</a>') + post(9, 'streaming-community.old')
         self.assertEqual(latest(html), (10, 'streaming-community.test'))

@@ -3,7 +3,9 @@ import json
 import os
 import re
 import subprocess
+import time
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 
 from bs4 import BeautifulSoup
@@ -22,14 +24,33 @@ def latest(html):
         if match and body:
             text = " ".join(body.stripped_strings)
             if re.search(r"dominio\s+aggiornato", text, re.I):
-                posts[int(match[1])] = text
+                posts[int(match[1])] = body
     if not posts:
         raise ValueError("Nessun annuncio riconosciuto su Telegram")
     number = max(posts)
-    parts = re.split(r"\bnuovo\s*:\s*", posts[number], flags=re.I)
+    body = posts[number]
+    separator = re.compile(r"\bnuovo\s*:\s*", re.I)
+    parts = separator.split(" ".join(body.stripped_strings))
     if len(parts) != 2:
         raise ValueError("Annuncio ambiguo o incompleto")
-    host = parts[1].lower().removeprefix("https://").removeprefix("http://").removesuffix("/")
+    label = parts[1].lower().removeprefix("https://").removeprefix("http://").removesuffix("/")
+    # Telegram may display just the brand. Only use a single link after "Nuovo:".
+    host = label
+    links = body.select("a[href]")
+    for link in links:
+        link.replace_with("[link]")
+    plain = separator.split(" ".join(body.stripped_strings))
+    if len(plain) != 2:
+        raise ValueError("Annuncio ambiguo")
+    if plain[1] != parts[1]:
+        if plain[1] != "[link]":
+            raise ValueError("Collegamento ambiguo")
+        target = links[-1]["href"].lower()
+        if not target.startswith("https://"):
+            raise ValueError("Collegamento non HTTPS")
+        host = target.removeprefix("https://").removesuffix("/")
+        if label not in ("streaming-community", host):
+            raise ValueError("Collegamento diverso dal testo")
     if not DOMAIN.fullmatch(host):
         raise ValueError("Formato del dominio inatteso")
     return number, host
@@ -47,11 +68,22 @@ def gh(*args):
     return subprocess.check_output(["gh", *args], text=True)
 
 
+def announcement():
+    url = f"https://t.me/s/{CHANNEL}"
+    for attempt in range(3):
+        try:
+            with urlopen(url, timeout=25) as response:
+                if response.url.split("?")[0].rstrip("/") != url:
+                    raise ValueError("Redirect Telegram inatteso")
+                return latest(response.read().decode("utf-8"))
+        except (URLError, TimeoutError, ConnectionError) as error:
+            if attempt == 2 or (isinstance(error, HTTPError) and error.code < 500):
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
 def main():
-    with urlopen(f"https://t.me/s/{CHANNEL}", timeout=25) as response:
-        if response.url.split("?")[0].rstrip("/") != f"https://t.me/s/{CHANNEL}":
-            raise ValueError("Redirect Telegram inatteso")
-        number, host = latest(response.read().decode("utf-8"))
+    number, host = announcement()
     remote = json.loads(REMOTE.read_text(encoding="utf-8-sig"))
     if remote.get("version") != 1 or not isinstance(remote.get("domains", {}), dict):
         raise ValueError("Formato remote.json non supportato")

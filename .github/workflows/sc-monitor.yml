@@ -1,5 +1,11 @@
 name: Controlla dominio StreamingCommunity
 on:
+  push:
+    branches: [main]
+    paths:
+      - sc_monitor.py
+      - test_sc_monitor.py
+      - .github/workflows/sc-monitor.yml
   schedule:
     - cron: "13,43 * * * *"
   workflow_dispatch:
