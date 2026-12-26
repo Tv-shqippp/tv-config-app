@@ -919,7 +919,44 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-tottenham---bournemouth",
+              "name": "Tottenham - Bournemouth",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Tottenham_Hotspur.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://seriieeaaaa.blogspot.com/p/high-intensity-full-body-conditioning_01633341965.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-fulham---brighton",
+              "name": "Fulham - Brighton",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Fulham_FC_shield.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://seriieeaaaa.blogspot.com/p/high-efficiency-cardiovascular-exercise.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-hull-city---liverpool",
+              "name": "Hull City - Liverpool",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/08/Hull_City_A.F.C._logo.svg_.webp",
+              "type": "dynamic_hls",
+              "pageUrl": "https://kosovari.online/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-newcastle---manchester-city",
+              "name": "Newcastle - Manchester City",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/3840px-Newcastle_United_Logo.svg_-scaled.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://kosovari.online/",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
