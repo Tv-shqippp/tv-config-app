@@ -1,4 +1,6 @@
 """Check public announcements and synchronize both TV settings automatically."""
+import ipaddress
+import socket
 import json
 import os
 import re
@@ -10,9 +12,39 @@ from urllib.request import urlopen
 from bs4 import BeautifulSoup
 
 CHANNEL = "streaming_community"
-DOMAIN = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)?streaming-community\.[a-z]{2,24}")
+LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
+NEW = re.compile(r"\bnuovo\s*:\s*", re.I)
 CONFIG = Path("sc_domain.txt")
 REMOTE = Path("remote.json")
+
+
+def https_host(url):
+    match = re.fullmatch(r"https://([^/]+)/?", url, re.I | re.ASCII)
+    if not match:
+        raise ValueError("È richiesto un dominio HTTPS senza percorso")
+    name = match[1].lower()
+    host = name.encode("idna").decode("ascii")
+    labels = host.split(".")
+    if (len(host) > 253 or len(labels) < 2 or not all(LABEL.fullmatch(s) for s in labels)
+            or not re.fullmatch(r"[a-z]{2,63}|xn--[a-z0-9-]+", labels[-1])
+            or labels[-1] in {"localhost", "local", "internal", "lan", "home", "arpa", "onion"}):
+        raise ValueError("Dominio non valido o locale")
+    for original, ascii_label in zip(name.split("."), labels, strict=True):
+        decoded = ascii_label.encode("ascii").decode("idna")
+        if not original.isascii() and decoded != original:
+            raise ValueError("Conversione ambigua del dominio")
+    return host
+
+
+def check_public_dns(host):
+    # Check every address returned to the runner, without requesting the site.
+    answers = socket.getaddrinfo(host + ".", 443, type=socket.SOCK_STREAM)
+    if not answers:
+        raise ValueError("Nessun indirizzo DNS")
+    for answer in answers:
+        ip = ipaddress.ip_address(answer[4][0])
+        if not ip.is_global or ip.is_multicast or ip.is_reserved:
+            raise ValueError("Il dominio punta a un indirizzo non pubblico")
 
 
 def latest(html):
@@ -30,30 +62,26 @@ def latest(html):
         raise ValueError("Nessun annuncio riconosciuto su Telegram")
     number = max(posts)
     body = posts[number]
-    separator = re.compile(r"\bnuovo\s*:\s*", re.I)
-    parts = separator.split(" ".join(body.stripped_strings))
+    parts = NEW.split(" ".join(body.stripped_strings))
     if len(parts) != 2:
         raise ValueError("Annuncio ambiguo o incompleto")
-    label = parts[1].lower().removeprefix("https://").removeprefix("http://").removesuffix("/")
-    # Telegram may display just the brand. Only use a single link after "Nuovo:".
-    host = label
     links = body.select("a[href]")
     for link in links:
         link.replace_with("[link]")
-    plain = separator.split(" ".join(body.stripped_strings))
+    plain = NEW.split(" ".join(body.stripped_strings))
     if len(plain) != 2:
         raise ValueError("Annuncio ambiguo")
-    if plain[1] != parts[1]:
-        if plain[1] != "[link]":
-            raise ValueError("Collegamento ambiguo")
-        target = links[-1]["href"].lower()
-        if not target.startswith("https://"):
-            raise ValueError("Collegamento non HTTPS")
-        host = target.removeprefix("https://").removesuffix("/")
-        if label not in ("streaming-community", host):
+    if plain[1] == parts[1]:
+        return number, https_host(parts[1])
+    if plain[1] != "[link]" or not parts[1]:
+        raise ValueError("Collegamento ambiguo")
+    host = https_host(links[-1]["href"])
+    # Telegram sometimes displays only the brand instead of the full URL.
+    label = parts[1].lower()
+    if label != "streaming-community":
+        visible = label if "://" in label else "https://" + label
+        if https_host(visible) != host:
             raise ValueError("Collegamento diverso dal testo")
-    if not DOMAIN.fullmatch(host):
-        raise ValueError("Formato del dominio inatteso")
     return number, host
 
 
@@ -85,8 +113,11 @@ def sync(number, host):
         raise ValueError("Dominio StreamingCommunity non valido in remote.json")
     old = CONFIG.read_text(encoding="utf-8-sig").strip()
     new = f"https://{host}/"
+    if https_host(new) != host:
+        raise ValueError("Dominio non normalizzato")
     changed = primary != new or old != new
     if changed:
+        check_public_dns(host)
         domains["streamingCommunity"] = new
         data = (json.dumps(remote, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
         if len(data) > 32768:
