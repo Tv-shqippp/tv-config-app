@@ -1,8 +1,7 @@
-"""Check public announcements and synchronize both TV settings after approval."""
+"""Check public announcements and synchronize both TV settings automatically."""
 import json
 import os
 import re
-import subprocess
 import time
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -11,7 +10,7 @@ from urllib.request import urlopen
 from bs4 import BeautifulSoup
 
 CHANNEL = "streaming_community"
-DOMAIN = re.compile(r"streaming-community\.[a-z]{2,24}")
+DOMAIN = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)?streaming-community\.[a-z]{2,24}")
 CONFIG = Path("sc_domain.txt")
 REMOTE = Path("remote.json")
 
@@ -19,6 +18,8 @@ REMOTE = Path("remote.json")
 def latest(html):
     posts = {}
     for node in BeautifulSoup(html, "html.parser").select("[data-post]"):
+        if "service_message" in node.get("class", []):
+            continue
         match = re.fullmatch(CHANNEL + r"/([0-9]+)", node["data-post"])
         body = node.select_one(".tgme_widget_message_text")
         if match and body:
@@ -56,18 +57,6 @@ def latest(html):
     return number, host
 
 
-def approved(event, ref, confirmation, number, host):
-    if not confirmation:
-        return False
-    if (event, ref, confirmation) != ("workflow_dispatch", "refs/heads/main", f"{number} {host}"):
-        raise ValueError("Conferma non valida o annuncio cambiato. Controlla il riepilogo.")
-    return True
-
-
-def gh(*args):
-    return subprocess.check_output(["gh", *args], text=True)
-
-
 def announcement():
     url = f"https://t.me/s/{CHANNEL}"
     for attempt in range(3):
@@ -82,8 +71,11 @@ def announcement():
             time.sleep(3 * (attempt + 1))
 
 
-def main():
-    number, host = announcement()
+def sync(number, host):
+    checkpoint = Path(".github/sc-last-post.txt")
+    previous = int(checkpoint.read_text().strip()) if checkpoint.exists() else 0
+    if number < previous:
+        raise ValueError("Annuncio precedente all'ultimo pubblicato")
     remote = json.loads(REMOTE.read_text(encoding="utf-8-sig"))
     if remote.get("version") != 1 or not isinstance(remote.get("domains", {}), dict):
         raise ValueError("Formato remote.json non supportato")
@@ -93,35 +85,30 @@ def main():
         raise ValueError("Dominio StreamingCommunity non valido in remote.json")
     old = CONFIG.read_text(encoding="utf-8-sig").strip()
     new = f"https://{host}/"
-    title = f"StreamingCommunity #{number} - {host}"
-    body = (f"[Annuncio Telegram](https://t.me/{CHANNEL}/{number})\n\n"
-            f"remote.json: `{primary or 'non impostato'}`\n\n"
-            f"sc_domain.txt: `{old}`\n\nProposta per entrambi: `{new}`\n\n")
-    changed = any(url not in (new, new[:-1]) for url in (primary, old))
+    changed = primary != new or old != new
     if changed:
-        body += ("Verifica il dominio prima di distribuirlo alle TV. Per approvare, apri "
-                 f"[Actions](https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/sc-monitor.yml), "
-                 f"seleziona **Run workflow** su **main** e inserisci `{number} {host}` nella conferma.")
-    else:
-        body += "Il dominio coincide con la configurazione."
-    with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
-        print(body, file=summary)
-    apply = approved(os.environ["GITHUB_EVENT_NAME"], os.environ["GITHUB_REF"],
-                     os.getenv("CONFIRM", "").strip(), number, host)
-    if not changed:
-        return
-    if apply:
         domains["streamingCommunity"] = new
         data = (json.dumps(remote, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
         if len(data) > 32768:
             raise ValueError("remote.json supera il limite di lettura dell'app")
-        REMOTE.write_bytes(data)
-        CONFIG.write_text(new + "\n", encoding="utf-8")
-        return
-    issues = json.loads(gh("api", "repos/{owner}/{repo}/issues?state=all&per_page=100"
-                           "&creator=github-actions%5Bbot%5D"))
-    if not any(issue["title"] == title for issue in issues):
-        print(gh("issue", "create", "--title", title, "--body", body))
+        if primary != new:
+            REMOTE.write_bytes(data)
+        if old != new:
+            CONFIG.write_text(new + "\n", encoding="utf-8")
+    if number > previous:
+        checkpoint.write_text(f"{number}\n", encoding="ascii")
+    return changed
+
+
+def main():
+    number, host = announcement()
+    changed = sync(number, host)
+    status = "Aggiornamento preparato" if changed else "File già allineati"
+    message = f"{status} per remote.json e sc_domain.txt: `{host}` ([annuncio #{number}](https://t.me/{CHANNEL}/{number}))"
+    print(message)
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+            print(message, file=summary)
 
 
 if __name__ == "__main__":

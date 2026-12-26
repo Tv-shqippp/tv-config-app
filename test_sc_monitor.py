@@ -1,5 +1,9 @@
 import unittest
-from sc_monitor import approved, latest
+from sc_monitor import latest, sync
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from contextlib import chdir
 
 
 def post(n, value):
@@ -42,63 +46,45 @@ class MonitorTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 latest(post(9, 'streaming-community.old') + post(10, value))
 
-    def test_confirmation(self):
-        main = 'refs/heads/main'
-        host = 'streaming-community.test'
-        self.assertFalse(approved('schedule', main, '', 10, host))
-        self.assertTrue(approved('workflow_dispatch', main, '10 ' + host, 10, host))
-        for event, ref, value in [('schedule', main, '10 ' + host),
-                                  ('workflow_dispatch', main, '9 ' + host),
-                                  ('workflow_dispatch', 'dev', '10 ' + host)]:
-            with self.assertRaises(ValueError):
-                approved(event, ref, value, 10, host)
+    def test_pinned_notice_and_subdomain(self):
+        host = "poi.streaming-community.report"
+        html = post(104, f'<a href="https://{host}/">streaming-community</a>')
+        notice = post(105, "streaming-community").replace("data-post", 'class="service_message" data-post')
+        self.assertEqual(latest(html + notice), (104, host))
+        with self.assertRaises(ValueError):
+            latest(notice)
+
+    def test_bad_subdomain(self):
+        for prefix in ("-bad.", "a..", "user@", "a/b.", "a:80.", "a" * 64 + "."):
+            with self.subTest(prefix=prefix), self.assertRaises(ValueError):
+                latest(post(106, prefix + "streaming-community.test"))
+
 
 class SyncTest(unittest.TestCase):
-    def test_sync(self):
-        import json
-        import os
-        from pathlib import Path
-        from tempfile import TemporaryDirectory
-        from unittest.mock import patch
-        import sc_monitor as monitor
-
-        with TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            remote, legacy = root / "remote.json", root / "sc_domain.txt"
-            env = dict(GITHUB_EVENT_NAME="schedule", GITHUB_REF="refs/heads/main",
-                       GITHUB_REPOSITORY="test/test", GITHUB_STEP_SUMMARY=str(root / "summary"),
-                       CONFIRM="")
-            with patch.dict(os.environ, env), patch.object(monitor, "REMOTE", remote), \
-                    patch.object(monitor, "CONFIG", legacy), patch.object(monitor, "urlopen") as fetch, \
-                    patch.object(monitor, "gh", return_value="[]") as gh:
-                response = fetch.return_value.__enter__.return_value
-                response.url = "https://t.me/s/streaming_community"
-                response.read.return_value = post(10, "streaming-community.test").encode()
-                new = "https://streaming-community.test/"
-                for primary, old in [("", new), (new, "https://old.test/"), ("", "https://old.test/")]:
-                    obj = {"version": 1, "domains": {"filma24": "https://other.test/",
-                                                     "streamingCommunity": primary},
-                           "announcement": {"message": "Caff\u00e8"}, "theme": "default"}
-                    remote.write_text(json.dumps(obj), encoding="utf-8")
-                    legacy.write_text(old)
-                    os.environ.update(env)
-                    gh.reset_mock()
-                    monitor.main()
-                    self.assertEqual(gh.call_count, 2)
-                    self.assertEqual(json.loads(remote.read_bytes()), obj)
-                    self.assertEqual(legacy.read_text(), old)
-                    os.environ.update(GITHUB_EVENT_NAME="workflow_dispatch", CONFIRM="10 streaming-community.test")
-                    monitor.main()
-                    obj["domains"]["streamingCommunity"] = new
-                    self.assertEqual(json.loads(remote.read_bytes()), obj)
-                    self.assertEqual(legacy.read_text().strip(), new)
-                    gh.reset_mock()
-                    os.environ.update(env)
-                    monitor.main()
-                    gh.assert_not_called()
-                remote.write_text("{")
-                os.environ.update(GITHUB_EVENT_NAME="workflow_dispatch", CONFIRM="10 streaming-community.test")
-                legacy.write_text("unchanged")
+    def test_auto_sync(self):
+        with TemporaryDirectory() as tmp, chdir(tmp):
+            Path(".github").mkdir()
+            remote, legacy = Path("remote.json"), Path("sc_domain.txt")
+            host = "poi.streaming-community.test"
+            new = f"https://{host}/"
+            for old, primary in [("old", "old"), (new, "old"), ("old", new)]:
+                obj = {"version": 1, "domains": {"streamingCommunity": primary,
+                       "filma24": "https://other.test/"}, "theme": "default"}
+                remote.write_text(json.dumps(obj))
+                legacy.write_text(old)
+                self.assertTrue(sync(104, host))
+                obj["domains"]["streamingCommunity"] = new
+                self.assertEqual(json.loads(remote.read_bytes()), obj)
+                self.assertEqual(legacy.read_text().strip(), new)
+                self.assertFalse(sync(104, host))
+            with self.assertRaises(ValueError):
+                sync(103, "streaming-community.old")
+            self.assertEqual(legacy.read_text().strip(), new)
+            self.assertEqual(json.loads(remote.read_bytes()), obj)
+            for broken in ("{", json.dumps({"version": 1, "large": "a" * 33000})):
+                remote.write_text(broken)
                 with self.assertRaises(ValueError):
-                    monitor.main()
-                self.assertEqual(legacy.read_text(), "unchanged")
+                    sync(106, "streaming-community.next")
+                self.assertEqual(legacy.read_text().strip(), new)
+                self.assertEqual(remote.read_text(), broken)
+                self.assertEqual(Path(".github/sc-last-post.txt").read_text().strip(), "104")
