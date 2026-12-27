@@ -919,17 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-newcastle---manchester-city",
-              "name": "Newcastle - Manchester City",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/3840px-Newcastle_United_Logo.svg_-scaled.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://sites.google.com/view/fitnes-school/how-sleep-directly-impacts-your-fitness-goals",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
