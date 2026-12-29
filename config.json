@@ -919,7 +919,26 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": []
+          "items": [
+            {
+              "id": "sport-tottenham---brighton",
+              "name": "Tottenham - Brighton",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/250px-Tottenham_Hotspur.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://seriieeaaaa.blogspot.com/p/high-intensity-full-body-conditioning_01633341965.html?serv=5",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            },
+            {
+              "id": "sport-everton---manchester-city",
+              "name": "Everton - Manchester City",
+              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Everton_FC_logo.svg_.png",
+              "type": "dynamic_hls",
+              "pageUrl": "https://sites.google.com/view/fitnes-school/how-sleep-directly-impacts-your-fitness-goals",
+              "referer": "https://kosovari.online/",
+              "forceWeb": true
+            }
+          ]
         },
         {
           "id": "sport-damitv",
