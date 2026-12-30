@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "5.0.11",
+  "versionCode": 35,
+  "versionName": "5.0.12",
   "apkUrl": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/app-release.apk?v=34",
-  "releaseNotes": "Multiview tani hap videon me një prekje. Pasi të ktheheni te katër videot me butonin Prapa, shtypni një herë OK në telekomandë për të rihapur të njëjtën video në ekran të plotë.",
+  "releaseNotes": "Nuovi aggiornamenti",
   "mandatory": false
 }
