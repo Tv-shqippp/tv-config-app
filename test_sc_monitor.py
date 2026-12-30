@@ -14,6 +14,16 @@ def post(n, value):
 
 
 class MonitorTest(unittest.TestCase):
+    def test_domain_announcement_formats(self):
+        host = "vai.streaming-community.test"
+        link = f'<a href="https://{host}/">streaming-community</a>'
+        for value in (link + " (aggiornato)", '<i><b>➡️</b></i> ' + link):
+            html = post(110, value).replace("Nuovo:", "Nuovo dominio:")
+            notice = post(111, '<span class="tgme_widget_service_strong_text">pinned</span>')
+            self.assertEqual(latest(html + notice), (110, host))
+            with self.assertRaises(ValueError):
+                latest(html.replace(link, link + link))
+
     def test_retry_timeout(self):
         from unittest.mock import patch, MagicMock
         import sc_monitor as monitor

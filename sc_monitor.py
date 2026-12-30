@@ -13,7 +13,17 @@ from bs4 import BeautifulSoup
 
 CHANNEL = "streaming_community"
 LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
-NEW = re.compile(r"\bnuovo\s*:\s*", re.I)
+NEW = re.compile(r"\bnuovo(?:\s+dominio)?\s*:\s*", re.I)
+
+
+def target(text):
+    parts = NEW.split(text)
+    if len(parts) != 2:
+        raise ValueError("Annuncio ambiguo o incompleto")
+    value = re.sub(r"^➡\ufe0f?\s*", "", parts[1])
+    return re.sub(r"\s*\(aggiornato\)$", "", value, flags=re.I).strip()
+
+
 CONFIG = Path("sc_domain.txt")
 REMOTE = Path("remote.json")
 
@@ -50,7 +60,7 @@ def check_public_dns(host):
 def latest(html):
     posts = {}
     for node in BeautifulSoup(html, "html.parser").select("[data-post]"):
-        if "service_message" in node.get("class", []):
+        if "service_message" in node.get("class", []) or node.select_one(".tgme_widget_service_strong_text"):
             continue
         match = re.fullmatch(CHANNEL + r"/([0-9]+)", node["data-post"])
         body = node.select_one(".tgme_widget_message_text")
@@ -62,22 +72,18 @@ def latest(html):
         raise ValueError("Nessun annuncio riconosciuto su Telegram")
     number = max(posts)
     body = posts[number]
-    parts = NEW.split(" ".join(body.stripped_strings))
-    if len(parts) != 2:
-        raise ValueError("Annuncio ambiguo o incompleto")
+    value = target(" ".join(body.stripped_strings))
     links = body.select("a[href]")
     for link in links:
         link.replace_with("[link]")
-    plain = NEW.split(" ".join(body.stripped_strings))
-    if len(plain) != 2:
-        raise ValueError("Annuncio ambiguo")
-    if plain[1] == parts[1]:
-        return number, https_host(parts[1])
-    if plain[1] != "[link]" or not parts[1]:
+    plain = target(" ".join(body.stripped_strings))
+    if plain == value:
+        return number, https_host(value)
+    if plain != "[link]" or not value:
         raise ValueError("Collegamento ambiguo")
     host = https_host(links[-1]["href"])
     # Telegram sometimes displays only the brand instead of the full URL.
-    label = parts[1].lower()
+    label = value.lower()
     if label != "streaming-community":
         visible = label if "://" in label else "https://" + label
         if https_host(visible) != host:
