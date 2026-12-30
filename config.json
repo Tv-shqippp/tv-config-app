@@ -1,7 +1,7 @@
 {
-  "version": 2026111578,
+  "version": 2026111579,
   "communityCatalogAfter": "filma-shqip",
-  "updated": "2026-12-23T22:01:41Z",
+  "updated": "2026-12-30T14:52:48Z",
   "globalAlert": "",
   "sections": [
     {
@@ -17394,6 +17394,10 @@
               "name": "BIG BROTHER 1 KOSOVA (7)"
             },
             {
+              "id": "2163930146",
+              "name": "BIG BROTHER 1 KS (6)"
+            },
+            {
               "id": "2757997483",
               "name": "BIG BROTHER 1 (1)"
             }
@@ -17412,10 +17416,6 @@
             {
               "id": "334076190",
               "name": "BIG BROTHER 2 KOSOVA (7)"
-            },
-            {
-              "id": "3821259131",
-              "name": "BIG BROTHER 2 (1)"
             }
           ]
         },
@@ -17433,6 +17433,14 @@
               "id": "bbvipal-1",
               "name": "BBAL 1 HD",
               "provider": "BBVIPAL"
+            },
+            {
+              "id": "2290673161",
+              "name": "BIG BROTHER 1 (7)"
+            },
+            {
+              "id": "2744217815",
+              "name": "BIG BROTHER 1 (6)"
             },
             {
               "id": "2550632094",
@@ -17455,6 +17463,18 @@
               "id": "bbvipal-2",
               "name": "BBAL 2 HD",
               "provider": "BBVIPAL"
+            },
+            {
+              "id": "3475545305",
+              "name": "BIG BROTHER 2 (7)"
+            },
+            {
+              "id": "3828419079",
+              "name": "BIG BROTHER 2 (6)"
+            },
+            {
+              "id": "3821259131",
+              "name": "BIG BROTHER 2 (1)"
             }
           ],
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/bbal2.png"
