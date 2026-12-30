@@ -13,17 +13,6 @@ from bs4 import BeautifulSoup
 
 CHANNEL = "streaming_community"
 LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
-NEW = re.compile(r"\bnuovo(?:\s+dominio)?\s*:\s*", re.I)
-
-
-def target(text):
-    parts = NEW.split(text)
-    if len(parts) != 2:
-        raise ValueError("Annuncio ambiguo o incompleto")
-    value = re.sub(r"^➡\ufe0f?\s*", "", parts[1])
-    return re.sub(r"\s*\(aggiornato\)$", "", value, flags=re.I).strip()
-
-
 CONFIG = Path("sc_domain.txt")
 REMOTE = Path("remote.json")
 
@@ -65,29 +54,37 @@ def latest(html):
         match = re.fullmatch(CHANNEL + r"/([0-9]+)", node["data-post"])
         body = node.select_one(".tgme_widget_message_text")
         if match and body:
-            text = " ".join(body.stripped_strings)
-            if re.search(r"dominio\s+aggiornato", text, re.I):
-                posts[int(match[1])] = body
+            posts[int(match[1])] = body
     if not posts:
-        raise ValueError("Nessun annuncio riconosciuto su Telegram")
+        raise ValueError("Nessun post Telegram")
     number = max(posts)
     body = posts[number]
-    value = target(" ".join(body.stripped_strings))
-    links = body.select("a[href]")
-    for link in links:
-        link.replace_with("[link]")
-    plain = target(" ".join(body.stripped_strings))
-    if plain == value:
-        return number, https_host(value)
-    if plain != "[link]" or not value:
-        raise ValueError("Collegamento ambiguo")
-    host = https_host(links[-1]["href"])
-    # Telegram sometimes displays only the brand instead of the full URL.
-    label = value.lower()
-    if label != "streaming-community":
-        visible = label if "://" in label else "https://" + label
-        if https_host(visible) != host:
-            raise ValueError("Collegamento diverso dal testo")
+    for removed in body.select("s, del, strike"):
+        removed.decompose()
+    caption = body.get_text(" ", strip=True)
+
+    # Read actual destinations, independently of headings, emoji and captions.
+    urls = []
+    for link in body.select("a[href]"):
+        url = link["href"]
+        label = link.get_text(" ", strip=True)
+        link.decompose()
+        if re.match(r"https?://(?:t\.me|telegram\.me)(?:/|$)", url, re.I):
+            continue
+        if "." in label and " " not in label:
+            visible = label if "://" in label else "https://" + label
+            if https_host(visible) != https_host(url):
+                raise ValueError("Collegamento diverso dal testo")
+        urls.append(url)
+    urls.extend(re.findall(r"(?<!\S)https?://\S+", body.get_text(" ", strip=True), re.I))
+    if len(urls) != 1:
+        raise ValueError("Serve un solo collegamento esterno nel post")
+    host = https_host(urls[0])
+    if not ({"streaming-community", "streamingcommunity"} & set(host.split("."))
+            or re.search(r"streaming[- ]?community|dominio\s+aggiornato", caption, re.I)):
+        raise ValueError("Link estraneo a StreamingCommunity")
+    if host in {"t.me", "telegram.me"}:
+        raise ValueError("Link Telegram non utilizzabile")
     return number, host
 
 

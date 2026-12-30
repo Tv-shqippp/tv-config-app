@@ -14,6 +14,17 @@ def post(n, value):
 
 
 class MonitorTest(unittest.TestCase):
+    def test_direct_link_without_format(self):
+        link = '<a href="https://vai.streaming-community.test/">Apri qui</a>'
+        invite = '<a href="https://t.me/channel">Telegram</a>'
+        html = ('<div data-post="streaming_community/111">'
+                '<div class="tgme_widget_message_text">{} </div></div>')
+        self.assertEqual(latest(html.format(invite + link)), (111, "vai.streaming-community.test"))
+        for bad in (invite, 'Promo https://other.test/', link + ' https://other.test/',
+                    link + '<a href="https://other.test/">x</a>'):
+            with self.assertRaises(ValueError):
+                latest(html.format(bad))
+
     def test_domain_announcement_formats(self):
         host = "vai.streaming-community.test"
         link = f'<a href="https://{host}/">streaming-community</a>'
@@ -38,7 +49,7 @@ class MonitorTest(unittest.TestCase):
     def test_short_link_label(self):
         link = '<a href="https://streaming-community.test/">streaming-community</a>'
         html = post(103, link).replace("streaming-community.old",
-            '<a href="https://streaming-community.old/">streaming-community.old</a>')
+            '<s><a href="https://streaming-community.old/">streaming-community.old</a></s>')
         self.assertEqual(latest(html), (103, "streaming-community.test"))
         for bad in (link + link, link.replace(".test/", ".test/path"),
                     link.replace(".test/", ".test?query"), link.replace("https:", "http:"),
