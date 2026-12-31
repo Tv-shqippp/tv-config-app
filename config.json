@@ -919,26 +919,7 @@
           "subtitle": "AlbaPlayer / Server 1..7",
           "icon": "https://raw.githubusercontent.com/Tv-shqippp/tv-config-app/main/icon/sport.jpg",
           "type": "group",
-          "items": [
-            {
-              "id": "sport-aston-villa---liverpool",
-              "name": "Aston Villa - Liverpool",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/02/Aston_Villa_FC_new_crest.png",
-              "type": "dynamic_hls",
-              "pageUrl": "https://seriieeaaaa.blogspot.com/p/walking-while-holding-heavy-weights.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            },
-            {
-              "id": "sport-ipswich-town---chelsea",
-              "name": "Ipswich Town - Chelsea",
-              "icon": "https://kosovari.online/wp-content/uploads/2026/08/Ipswich_Town.svg_.webp",
-              "type": "dynamic_hls",
-              "pageUrl": "https://seriieeaaaa.blogspot.com/p/barbell-or-bodyweight-squats.html?serv=5",
-              "referer": "https://kosovari.online/",
-              "forceWeb": true
-            }
-          ]
+          "items": []
         },
         {
           "id": "sport-damitv",
